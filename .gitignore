@@ -1,0 +1,31 @@
+# 原始数据与中间产物（体积大，不入库）
+data/raw/
+data/fastq/
+data/ref/
+results/aligned/
+results/counts/
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.sra
+
+# Galaxy 导出
+galaxy_exports/
+
+# R / Python 环境与缓存
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 本地笔记与草稿
+notes/
+*.docx
+*.pdf
+
+# 系统
+.DS_Store
+Thumbs.db
